@@ -1,4 +1,6 @@
 .venv/
 test-results/
 report.html
+report_problem.html
 __pycache__/
+.pytest_cache/
